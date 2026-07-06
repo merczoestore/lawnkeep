@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LawnKeep – Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Public+Sans:wght@300..700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8f7ef; --surface: #ffffff; --divider: #e3e1d3;
+      --text: #1b2a1e; --muted: #6b7168; --ink: #0b3820; --primary: #328b3c;
+      --display: 'Fraunces', Georgia, serif; --body: 'Public Sans', system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #101612; --surface: #182018; --divider: #263127;
+              --text: #e8ebe5; --muted: #96a099; --ink: #cfe0d2; --primary: #5cb469; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--body); background: var(--bg); color: var(--text);
+           line-height: 1.7; font-size: 1.0625rem; -webkit-font-smoothing: antialiased; }
+    header { display: flex; align-items: center; justify-content: space-between;
+             padding: 1rem 1.5rem; border-bottom: 1px solid var(--divider); }
+    .logo { display: flex; align-items: center; gap: 0.65rem; text-decoration: none; color: var(--text); }
+    .mark { width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(160deg, #0b3820, #328b3c);
+            display: flex; align-items: center; justify-content: center; font-size: 18px; }
+    .logo b { font-family: var(--display); font-weight: 600; font-size: 1.15rem; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.1rem; font-size: 0.9rem; }
+    nav a:hover, nav a[aria-current] { color: var(--primary); }
+    main { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+    h1 { font-family: var(--display); color: var(--ink); font-size: clamp(2rem, 5vw, 2.75rem);
+         font-weight: 600; margin-bottom: 0.5rem; }
+    .lede { color: var(--muted); margin-bottom: 2.5rem; }
+    details { background: var(--surface); border: 1px solid var(--divider); border-radius: 12px;
+              padding: 1rem 1.3rem; margin-bottom: 0.9rem; }
+    summary { font-weight: 600; cursor: pointer; color: var(--ink); }
+    details p { margin-top: 0.7rem; color: var(--text); }
+    a { color: var(--primary); }
+    .contact { text-align: center; margin-top: 3rem; padding: 1.6rem; background: var(--surface);
+               border: 1px solid var(--divider); border-radius: 12px; }
+    .contact a { font-weight: 600; font-size: 1.1rem; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 2rem;
+             border-top: 1px solid var(--divider); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="privacy-policy.html"><span class="mark">🌱</span><b>LawnKeep</b></a>
+    <nav>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Support</h1>
+    <p class="lede">Answers to the most common questions about LawnKeep.</p>
+
+    <details>
+      <summary>How is my schedule built?</summary>
+      <p>Your state sets your climate zone (cool, warm or transition), and your grass type sets the details — mowing height, feeding windows, the right months to seed or aerate. From that, LawnKeep builds a 12-month plan and shows you the handful of tasks that matter each week.</p>
+    </details>
+    <details>
+      <summary>I don't know my grass type</summary>
+      <p>Pick <strong>"I'm not sure — pick for me"</strong> during setup and LawnKeep will use the most common grass for your zone. You can change it anytime in Settings — the plan updates instantly.</p>
+    </details>
+    <details>
+      <summary>I moved or picked the wrong state</summary>
+      <p>Open <strong>Settings</strong> (gear icon on the This Week screen) and change your state. Your climate zone and schedule update immediately.</p>
+    </details>
+    <details>
+      <summary>Why are future months locked?</summary>
+      <p>The current month's plan is free. Seeing the full year ahead — every seeding, feeding and weed-control window — requires <strong>LawnKeep Pro</strong>: yearly (with a 3-day free trial) or a one-time lifetime purchase.</p>
+    </details>
+    <details>
+      <summary>How do I add photos to my journal?</summary>
+      <p>Photos are a Pro feature. With Pro unlocked, tap <strong>+</strong> in the Journal tab and pick a photo. Before/after photos are the most satisfying way to watch your lawn improve.</p>
+    </details>
+    <details>
+      <summary>How does the weekly streak work?</summary>
+      <p>Check off at least one task in a week and the week counts toward your streak. Miss a whole week and the streak resets. The current week never breaks your streak while it's still in progress.</p>
+    </details>
+    <details>
+      <summary>How do I cancel my subscription?</summary>
+      <p>Subscriptions are managed by Apple: open <strong>Settings &gt; your name &gt; Subscriptions</strong> on your iPhone, select LawnKeep Pro and tap Cancel. You keep access until the end of the paid period.</p>
+    </details>
+    <details>
+      <summary>I paid but Pro is still locked</summary>
+      <p>Open Settings in the app and tap <strong>Restore Purchases</strong>. If that doesn't fix it, make sure you're signed into the same Apple Account that made the purchase, then contact us.</p>
+    </details>
+    <details>
+      <summary>Is my data private?</summary>
+      <p>Completely. Everything stays on your device — no account, no server, no analytics. See the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+    </details>
+
+    <div class="contact">
+      <p>Still stuck? We reply fast.</p>
+      <a href="mailto:fxromualdnui@gmail.com">fxromualdnui@gmail.com</a>
+    </div>
+  </main>
+  <footer>© 2026 LawnKeep · The lawn plan that knows your grass.</footer>
+</body>
+</html>
